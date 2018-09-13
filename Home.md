@@ -1,11 +1,13 @@
 # Overview of code samples
 
-This page highlights a number of projects I have had the pleasure of working in recent years.
+This page highlights a number of projects I have had the pleasure of working on in recent years.
 It includes brief descriptions of the projects, samples of code and other artifacts I 
 contributed to the projects, and explanations of these samples in the context of the projects.
 
-Over than half of the source files are for **automated tests**, which in many ways are the most 
-important part of the projects, and serve as executable documentation of the production code.
+Over half of the source files listed represent **automated tests**.  Tests are in many ways 
+the most important part of the projects.  They emphasize *what* the software is intended to do 
+over *how* it does it, and they serve as executable documentation of the production code that 
+remains current, unlike static documentation in code can quickly go out of date.
 
 ***
 
