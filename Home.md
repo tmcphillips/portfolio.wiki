@@ -23,7 +23,7 @@ Artifact | Type | Description
 [timeseries-service/Dockerfile](https://github.com/openskope/timeseries-service/blob/master/Dockerfile) | Dockerfile | Definition of a Docker image for running the Java implementation of the timeseries microservice in production.
 [Exercise_timeseries_service .ipynb](http://nbviewer.jupyter.org/github/openskope/skope-notebooks/blob/master/Exercise_timeseries_service.ipynb) | IPython | Jupyter notebook exercising the time-series service using Python. By default it employs the production time-series service at http://app.openskope.org.
 [download_lbda_dataset .ipynb](http://nbviewer.jupyter.org/github/openskope/skope-notebooks/blob/master/download_lbda_v2_dataset_from_noaa.ipynb) | IPython | Jupyter notebook that downloads the original Palmer Modified Drought Index (PMDI) variable of the Living Blended Drought Product (LBDP) dataset from the public data repository hosted by NOAA. Analyzes the downloaded data and metadata, revealing the distribution of dataset values.
-[*Timeseries-Service README*](https://github.com/openskope/timeseries-service/blob/master/README.md) | *Documentation* | Instructions for deploying the Java implementation of the timeseries service, and for querying the service from other applications.
+[Timeseries-Service README](https://github.com/openskope/timeseries-service/blob/master/README.md) | Documentation | Instructions for deploying the Java implementation of the timeseries service, and for querying the service from other applications.
 ***
 
 ### YesWorkflow - Workflow annotation and provenance support for scripts
@@ -36,8 +36,8 @@ Artifact | Type | Description
 [LanguageModel.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/main/java/org/yesworkflow/LanguageModel.java) | Java | Class representing the variations in programming languages supported by YesWorkflow.  Enables YesWorkflow to detect YW annotations in the comments in programs written in any of these languages.
 [TestDefaultExtractor.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/test/java/org/yesworkflow/extract/TestDefaultExtractor.java) | Java tests | [JUnit](https://junit.org/junit4/) tests of the class used to extract YesWorkflow annotations from source code.
 [yw-graph-tests.cpp](https://github.com/yesworkflow-org/yw/blob/master/test/yw-graph-tests/yw_graph_tests.cpp) | C++ tests | Tests of the WorkflowGrapher class that renders YW models as DOT for input to GraphViz. Through the use of preprocessor macros, the same tests can be run using the [Microsoft unit test framework for C++](https://docs.microsoft.com/en-us/visualstudio/test/writing-unit-tests-for-c-cpp) on Windows, or the [Cpputest](https://cpputest.github.io/) framework on Linux and MacOS.
-[*YesWorkflow README*](https://github.com/yesworkflow-org/yw-prototypes/blob/master/README.md) | *documentation* | | *Overview of the YesWorkflow project, tutorial, and instructions for getting started with YesWorkflow.*
-
+[YesWorkflow README](https://github.com/yesworkflow-org/yw-prototypes/blob/master/README.md) | Documentation | Overview of the YesWorkflow project, user tutorial, and instructions for getting started with YesWorkflow at the command line.
+[try.yesworkflow.org](http://try.yesworkflow.org/) | Demo web application | Web application for experimenting with YesWorkflow features.  Includes an in-browser code editor and live visualization of YW annotations in the edited code.  Choose 'Crystals' from the drop-down menu in the upper left corner for an example Python script implementing a toy workflow for collecting data from multiple samples at a beam line.
 ***
 
 ### Kurator - Workflow automation for curating and cleaning biodiversity data
