@@ -4,15 +4,18 @@ This page highlights a number of projects I have had the pleasure of working in 
 It includes brief descriptions of the projects, samples of code and other artifacts I 
 contributed to the projects, and explanations of these samples in the context of the projects.
 
+Over than half of the source files are for **automated tests**, which in many ways are the most 
+important part of the projects, and serve as executable documentation of the production code.
+
 ***
 
 ### SKOPE - Web access to paleoclimate models and datasets
 
 Artifact | Type | Description
 ---------|------|------------
-[raster_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/src/skope/raster_dataset.py) | **Python** | Python module defining the `RasterDataset` class.  This class simplifies use of the GDAL libraries for reading, writing, and analyzing raster data sets, while shielding users from the challenges of correctly employing the GDAL python library.
-[test_create_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/tests/raster_dataset/test_create_dataset.py) | **Python** | [Pytest](https://docs.pytest.org) tests of the `RasterDataset.create()` factory method used to create new raster dataset files.
-[timeseries.post.tests.js](https://github.com/openskope/timeseries-service/blob/master/javascript/__tests__/timeseries.post.tests.js) | **Javascript** | [Jest](https://jestjs.io/) tests of the POST timeseries service.  Written in Javascript, these tests can verify the behavior of the original Java implementation of the timeseries service, and the new Python (Flask) implementation of the service.  The tests can be used as starting points for Javascript-based single page web applications that invoke the service.
+[raster_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/src/skope/raster_dataset.py) | Python | Python module defining the `RasterDataset` class.  This class simplifies use of the GDAL libraries for reading, writing, and analyzing raster data sets, while shielding users from the challenges of correctly employing the GDAL python library.
+[test_create_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/tests/raster_dataset/test_create_dataset.py) | Python | [Pytest](https://docs.pytest.org) tests of the `RasterDataset.create()` factory method used to create new raster dataset files.
+[timeseries.post.tests.js](https://github.com/openskope/timeseries-service/blob/master/javascript/__tests__/timeseries.post.tests.js) | Javascript | [Jest](https://jestjs.io/) tests of the POST timeseries service.  Written in Javascript, these tests can verify the behavior of the original Java implementation of the timeseries service, and the new Python (Flask) implementation of the service currently under development.  The tests also serve as examples for use in web applications that invoke either implementation of the service.
 ***
 
 ### YesWorkflow - Workflow annotation and provenance support for scripts
@@ -20,8 +23,9 @@ I am the primary developer of the **YesWorkflow** toolkit, which aims to provide
 
 Artifact | Type | Description
 ---------|------|------------
-[LanguageModel.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/main/java/org/yesworkflow/LanguageModel.java) | Java | Class representing the variations in programming languages supported by YesWorkflow.  Enables YesWorkflow to detect YW annotations in the comments in programs written in any of these languages.
 [YW.g4](https://github.com/yesworkflow-org/yw/blob/master/src/yw-parse/YW.g4) | ANTLR4 | [ANTLR](http://www.antlr.org/) grammar defining the YesWorkflow annotation language.  The ANTLR4 tool generates from this grammar C++ classes used to parse YW annotations in source code.
+[LanguageModel.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/main/java/org/yesworkflow/LanguageModel.java) | Java | Class representing the variations in programming languages supported by YesWorkflow.  Enables YesWorkflow to detect YW annotations in the comments in programs written in any of these languages.
+[TestDefaultExtractor.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/test/java/org/yesworkflow/extract/TestDefaultExtractor.java) | Java | [JUnit](https://junit.org/junit4/) tests of the class used to extract YesWorkflow annotations from source code.
 [*Getting Started*](https://github.com/yesworkflow-org/yw-prototypes/blob/master/README.md) | *documentation* | | *Overview of the YesWorkflow project, tutorial, and instructions for getting started with YesWorkflow.*
 
 ***
