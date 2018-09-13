@@ -40,7 +40,7 @@ Artifact | Type | Description
 [YesWorkflow README](https://github.com/yesworkflow-org/yw-prototypes/blob/master/README.md) | Documentation | Overview of the YesWorkflow project, user tutorial, and instructions for getting started with YesWorkflow at the command line.
 [try.yesworkflow.org](http://try.yesworkflow.org/) | Demo web application | Web application for experimenting with YesWorkflow features.  Includes an in-browser code editor and live visualization of YW annotations in the edited code.  Choose 'Crystals' from the drop-down menu in the upper left corner for an example Python script implementing a toy workflow for collecting data from multiple samples at a beam line.
 ***
-
+<!---
 ### Kurator - Workflow automation for curating and cleaning biodiversity data
 
 In the **Kurator** project (see [project wiki](http://wiki.datakurator.org/wiki/)) I helped implement a new scientific workflow specification language for cleaning and integrating biodiversity data, along with a dataflow engine for enacting these workflows using Akka-based actors written in Python or Java.
@@ -49,5 +49,5 @@ Artifact | Type | Description
 ---------|------|------------
 [KuratorActor.java](https://github.com/kurator-org/kurator-akka/blob/master/src/main/java/org/kurator/akka/KuratorActor.java) | Java | Base class for actors, the computational components in Kurator workflows.
 [*KuratorAkka README*](https://github.com/kurator-org/kurator-akka/blob/master/README.md) | *documentation* | | *Description of the Kurator-Akka Framework, with instructions for users and developers of actors and workflows.*
-
+-->
 
