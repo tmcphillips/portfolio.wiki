@@ -19,13 +19,14 @@ Artifact | Type | Description
 ***
 
 ### YesWorkflow - Workflow annotation and provenance support for scripts
-I am the primary developer of the **YesWorkflow** toolkit, which aims to provide a number of the benefits of using a scientific workflow management system without having to rewrite scripts and other scientific software.  Rather than reimplement code so that it can be executed and managed by a workflow engine, a YesWorkflow user simply adds special YesWorkflow (YW) comments to existing scripts. These comments declare how data is used and results produced, step by step, by the script. The YesWorkflow tools interpret the YW comments and produce graphical output that reveals the stages of computation and the flow of data in the script.
+I am the primary developer of the **YesWorkflow** (YW) toolkit, which aims to provide a number of the benefits of using a scientific workflow management system without having to rewrite scripts and other scientific software.  Rather than reimplement code so that it can be executed and managed by a workflow engine, a YesWorkflow user simply adds special YesWorkflow (YW) comments to existing scripts. These comments declare how data is used and results produced, step by step, by the script. The YesWorkflow tools interpret the YW comments and produce graphical output that reveals the stages of computation and the flow of data in the script.
 
 Artifact | Type | Description
 ---------|------|------------
 [YW.g4](https://github.com/yesworkflow-org/yw/blob/master/src/yw-parse/YW.g4) | ANTLR4 | [ANTLR](http://www.antlr.org/) grammar defining the YesWorkflow annotation language.  The ANTLR4 tool generates from this grammar C++ classes used to parse YW annotations in source code.
 [LanguageModel.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/main/java/org/yesworkflow/LanguageModel.java) | Java | Class representing the variations in programming languages supported by YesWorkflow.  Enables YesWorkflow to detect YW annotations in the comments in programs written in any of these languages.
 [TestDefaultExtractor.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/test/java/org/yesworkflow/extract/TestDefaultExtractor.java) | Java | [JUnit](https://junit.org/junit4/) tests of the class used to extract YesWorkflow annotations from source code.
+[yw-graph-tests.cpp](https://github.com/yesworkflow-org/yw/blob/master/test/yw-graph-tests/yw_graph_tests.cpp) | C++ | Tests of the WorkflowGrapher class that renders YW models as DOT for input to GraphViz. Through the use of preprocessor macros, the tests can be run using the [Microsoft unit test framework for C++](https://docs.microsoft.com/en-us/visualstudio/test/writing-unit-tests-for-c-cpp) on Windows, or the [Cpputest](https://cpputest.github.io/) framework on Linux and MacOS.
 [*Getting Started*](https://github.com/yesworkflow-org/yw-prototypes/blob/master/README.md) | *documentation* | | *Overview of the YesWorkflow project, tutorial, and instructions for getting started with YesWorkflow.*
 
 ***
