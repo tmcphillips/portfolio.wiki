@@ -8,15 +8,19 @@ contributed to the projects, and explanations of these samples in the context of
 
 ### SKOPE - Web access to paleoclimate models and datasets
 
+Artifact | Type | Description
+---------|------|------------
+[raster_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/src/skope/raster_dataset.py) | **Python** | Python module defining the RasterDataset class.
+ 
 ***
 
 ### YesWorkflow - Workflow annotation and provenance support for scripts
 I am the primary developer of the **YesWorkflow** toolkit, which aims to provide a number of the benefits of using a scientific workflow management system without having to rewrite scripts and other scientific software.  Rather than reimplement code so that it can be executed and managed by a workflow engine, a YesWorkflow user simply adds special YesWorkflow (YW) comments to existing scripts. These comments declare how data is used and results produced, step by step, by the script. The YesWorkflow tools interpret the YW comments and produce graphical output that reveals the stages of computation and the flow of data in the script.
 
-Artifact | Type | Language | Description
----------|------|----------|------------
-[**LanguageModel.java**](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/main/java/org/yesworkflow/LanguageModel.java) | source code | Java | Class representing the variations in programming languages supported by YesWorkflow.  Enables YesWorkflow to detect YW annotations in the comments in programs written in any of these languages.
-[**YW.g4**](https://github.com/yesworkflow-org/yw/blob/master/src/yw-parse/YW.g4) | source code | ANTLR4 | [ANTLR](http://www.antlr.org/) grammar defining the YesWorkflow annotation language.  The ANTLR4 tool generates from this grammar C++ classes used to parse YW annotations in source code.
+Artifact | Type | Description
+---------|------|------------
+[LanguageModel.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/main/java/org/yesworkflow/LanguageModel.java) | Java | Class representing the variations in programming languages supported by YesWorkflow.  Enables YesWorkflow to detect YW annotations in the comments in programs written in any of these languages.
+[YW.g4](https://github.com/yesworkflow-org/yw/blob/master/src/yw-parse/YW.g4) | ANTLR4 | [ANTLR](http://www.antlr.org/) grammar defining the YesWorkflow annotation language.  The ANTLR4 tool generates from this grammar C++ classes used to parse YW annotations in source code.
 [*Getting Started*](https://github.com/yesworkflow-org/yw-prototypes/blob/master/README.md) | *documentation* | | *Overview of the YesWorkflow project, tutorial, and instructions for getting started with YesWorkflow.*
 
 ***
@@ -25,9 +29,9 @@ Artifact | Type | Language | Description
 
 In the **Kurator** project (see [project wiki](http://wiki.datakurator.org/wiki/)) I helped implement a new scientific workflow specification language for cleaning and integrating biodiversity data, along with a dataflow engine for enacting these workflows using Akka-based actors written in Python or Java.
 
-Artifact | Type | Language | Description
----------|------|----------|------------
-[**KuratorActor.java**](https://github.com/kurator-org/kurator-akka/blob/master/src/main/java/org/kurator/akka/KuratorActor.java) | source code | Java | Base class for actors, the computational components in Kurator workflows.
+Artifact | Type | Description
+---------|------|------------
+[KuratorActor.java](https://github.com/kurator-org/kurator-akka/blob/master/src/main/java/org/kurator/akka/KuratorActor.java) | Java | Base class for actors, the computational components in Kurator workflows.
 [*Getting Started*](https://github.com/kurator-org/kurator-akka/blob/master/README.md) | *documentation* | | *Description of the Kurator-Akka Framework, with instructions for users and developers of actors and workflows.*
 
 
