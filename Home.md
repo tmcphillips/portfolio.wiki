@@ -14,8 +14,9 @@ important part of the projects, and serve as executable documentation of the pro
 Artifact | Type | Description
 ---------|------|------------
 [raster_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/src/skope/raster_dataset.py) | Python | Python module defining the `RasterDataset` class.  This class simplifies use of the GDAL libraries for reading, writing, and analyzing raster data sets, while shielding users from the challenges of correctly employing the GDAL python library.
-[test_create_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/tests/raster_dataset/test_create_dataset.py) | Python | [Pytest](https://docs.pytest.org) tests of the `RasterDataset.create()` factory method used to create new raster dataset files.
+[test_create_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/tests/raster_dataset/test_create_dataset.py) | Python tests | [Pytest](https://docs.pytest.org) tests of the `RasterDataset.create()` factory method used to create new raster dataset files.
 [timeseries.post.tests.js](https://github.com/openskope/timeseries-service/blob/master/javascript/__tests__/timeseries.post.tests.js) | Javascript | [Jest](https://jestjs.io/) tests of the POST timeseries service.  Written in Javascript, these tests can verify the behavior of the original Java implementation of the timeseries service, and the new Python (Flask) implementation of the service currently under development.  The tests also serve as examples for use in web applications that invoke either implementation of the service.
+[Timeseries Service README](https://github.com/openskope/timeseries-service/blob/master/README.md) | Documentation | Instructions for deploying the Java implementation of the timeseries service, and for querying the service from other applications.
 ***
 
 ### YesWorkflow - Workflow annotation and provenance support for scripts
