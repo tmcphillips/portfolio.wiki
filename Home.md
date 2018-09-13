@@ -15,8 +15,8 @@ Artifact | Type | Description
 ---------|------|------------
 [raster_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/src/skope/raster_dataset.py) | Python | Python module defining the `RasterDataset` class.  This class simplifies use of the GDAL libraries for reading, writing, and analyzing raster data sets, while shielding users from the challenges of correctly employing the GDAL python library.
 [test_create_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/tests/raster_dataset/test_create_dataset.py) | Python tests | [Pytest](https://docs.pytest.org) tests of the `RasterDataset.create()` factory method used to create new raster dataset files.
-[timeseries.post.tests.js](https://github.com/openskope/timeseries-service/blob/master/javascript/__tests__/timeseries.post.tests.js) | Javascript | [Jest](https://jestjs.io/) tests of the POST timeseries service.  Written in Javascript, these tests can verify the behavior of the original Java implementation of the timeseries service, and the new Python (Flask) implementation of the service currently under development.  The tests also serve as examples for use in web applications that invoke either implementation of the service.
-[Timeseries Service README](https://github.com/openskope/timeseries-service/blob/master/README.md) | Documentation | Instructions for deploying the Java implementation of the timeseries service, and for querying the service from other applications.
+[timeseries.post.tests.js](https://github.com/openskope/timeseries-service/blob/master/javascript/__tests__/timeseries.post.tests.js) | Javascript tests | [Jest](https://jestjs.io/) tests of the POST timeseries service.  Written in Javascript, these tests can verify the behavior of the original Java implementation of the timeseries service, and the new Python (Flask) implementation of the service currently under development.  The tests also serve as examples for use in web applications that invoke either implementation of the service.
+[*Timeseries README*](https://github.com/openskope/timeseries-service/blob/master/README.md) | *Documentation* | Instructions for deploying the Java implementation of the timeseries service, and for querying the service from other applications.
 ***
 
 ### YesWorkflow - Workflow annotation and provenance support for scripts
@@ -26,9 +26,9 @@ Artifact | Type | Description
 ---------|------|------------
 [YW.g4](https://github.com/yesworkflow-org/yw/blob/master/src/yw-parse/YW.g4) | ANTLR4 | [ANTLR](http://www.antlr.org/) grammar defining the YesWorkflow annotation language.  The ANTLR4 tool generates from this grammar C++ classes used to parse YW annotations in source code.
 [LanguageModel.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/main/java/org/yesworkflow/LanguageModel.java) | Java | Class representing the variations in programming languages supported by YesWorkflow.  Enables YesWorkflow to detect YW annotations in the comments in programs written in any of these languages.
-[TestDefaultExtractor.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/test/java/org/yesworkflow/extract/TestDefaultExtractor.java) | Java | [JUnit](https://junit.org/junit4/) tests of the class used to extract YesWorkflow annotations from source code.
-[yw-graph-tests.cpp](https://github.com/yesworkflow-org/yw/blob/master/test/yw-graph-tests/yw_graph_tests.cpp) | C++ | Tests of the WorkflowGrapher class that renders YW models as DOT for input to GraphViz. Through the use of preprocessor macros, the tests can be run using the [Microsoft unit test framework for C++](https://docs.microsoft.com/en-us/visualstudio/test/writing-unit-tests-for-c-cpp) on Windows, or the [Cpputest](https://cpputest.github.io/) framework on Linux and MacOS.
-[*Getting Started*](https://github.com/yesworkflow-org/yw-prototypes/blob/master/README.md) | *documentation* | | *Overview of the YesWorkflow project, tutorial, and instructions for getting started with YesWorkflow.*
+[TestDefaultExtractor.java](https://github.com/yesworkflow-org/yw-prototypes/blob/master/src/test/java/org/yesworkflow/extract/TestDefaultExtractor.java) | Java tests | [JUnit](https://junit.org/junit4/) tests of the class used to extract YesWorkflow annotations from source code.
+[yw-graph-tests.cpp](https://github.com/yesworkflow-org/yw/blob/master/test/yw-graph-tests/yw_graph_tests.cpp) | C++ tests | Tests of the WorkflowGrapher class that renders YW models as DOT for input to GraphViz. Through the use of preprocessor macros, the tests can be run using the [Microsoft unit test framework for C++](https://docs.microsoft.com/en-us/visualstudio/test/writing-unit-tests-for-c-cpp) on Windows, or the [Cpputest](https://cpputest.github.io/) framework on Linux and MacOS.
+[*YesWorkflow README*](https://github.com/yesworkflow-org/yw-prototypes/blob/master/README.md) | *documentation* | | *Overview of the YesWorkflow project, tutorial, and instructions for getting started with YesWorkflow.*
 
 ***
 
@@ -39,6 +39,6 @@ In the **Kurator** project (see [project wiki](http://wiki.datakurator.org/wiki/
 Artifact | Type | Description
 ---------|------|------------
 [KuratorActor.java](https://github.com/kurator-org/kurator-akka/blob/master/src/main/java/org/kurator/akka/KuratorActor.java) | Java | Base class for actors, the computational components in Kurator workflows.
-[*Getting Started*](https://github.com/kurator-org/kurator-akka/blob/master/README.md) | *documentation* | | *Description of the Kurator-Akka Framework, with instructions for users and developers of actors and workflows.*
+[*KuratorAkka README*](https://github.com/kurator-org/kurator-akka/blob/master/README.md) | *documentation* | | *Description of the Kurator-Akka Framework, with instructions for users and developers of actors and workflows.*
 
 
