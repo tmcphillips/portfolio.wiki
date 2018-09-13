@@ -4,10 +4,13 @@ This page highlights a number of projects I have had the pleasure of working in 
 It includes brief descriptions of the projects, samples of code and other artifacts I 
 contributed to the projects, and explanations of these samples in the context of the projects.
 
-## SKOPE - Web access to paleoclimate models and datasets.
+***
 
+### SKOPE - Web access to paleoclimate models and datasets
 
-## YesWorkflow - Provenance declaration and query capabilities for conventional scripts.
+***
+
+### YesWorkflow - Provenance declaration and query capabilities for conventional scripts
 
 Artifact | Type | Language | Description
 ---------|------|----------|------------
@@ -15,7 +18,9 @@ Artifact | Type | Language | Description
 [**YW.g4**](https://github.com/yesworkflow-org/yw/blob/master/src/yw-parse/YW.g4) | source code | ANTLR4 | [ANTLR](http://www.antlr.org/) grammar defining the YesWorkflow annotation language.  The ANTLR4 tool generates from this grammar C++ classes used to parse YW annotations in source code.
 [*Getting Started*](https://github.com/yesworkflow-org/yw-prototypes/blob/master/README.md) | *documentation* | | *Overview of the YesWorkflow project, tutorial, and instructions for getting started with YesWorkflow.*
 
-## Kurator - Scientific workflow framework for curation and cleaning biodiversity data
+***
+
+### Kurator - Scientific workflow framework for curation and cleaning biodiversity data
 
 In the **Kurator** project (see [project wiki](http://wiki.datakurator.org/wiki/)) I helped implement a new scientific workflow specification language for cleaning and integrating biodiversity data, along with a dataflow engine for enacting these workflows using Akka-based actors written in Python or Java.
 
