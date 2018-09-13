@@ -10,7 +10,7 @@ contributed to the projects, and explanations of these samples in the context of
 
 ***
 
-### YesWorkflow - Workflow annotation and provenance support for conventional scripts
+### YesWorkflow - Workflow annotation and provenance support for scripts
 I am the primary developer of the **YesWorkflow** toolkit, which aims to provide a number of the benefits of using a scientific workflow management system without having to rewrite scripts and other scientific software.  Rather than reimplement code so that it can be executed and managed by a workflow engine, a YesWorkflow user simply adds special YesWorkflow (YW) comments to existing scripts. These comments declare how data is used and results produced, step by step, by the script. The YesWorkflow tools interpret the YW comments and produce graphical output that reveals the stages of computation and the flow of data in the script.
 
 Artifact | Type | Language | Description
