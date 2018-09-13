@@ -13,17 +13,20 @@ likely to be out of sync with the latest revision of the code.
 
 ### SKOPE - Web access to paleoclimate models and datasets
 
+The [SKOPE](https://www.openskope.org/) (Synthesizing Knowledge of Past Environments) project is delivering an online resource for discovering, exploring, visualizing, and synthesizing paleoenvironmental data and models. A prototype of the application is available at https://app.openskope.org.  We are currently transitioning the SKOPE platform to technologies (including Docker, Python, Flask, Javascript, and Jupyter) conducive to deployment, extension, documentation, and maintenance by members of the SKOPE user community.
+
 Artifact | Type | Description
 ---------|------|------------
 [raster_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/src/skope/raster_dataset.py) | Python | Python module defining the `RasterDataset` class.  This class simplifies use of the GDAL libraries for reading, writing, and analyzing raster data sets, while shielding users from the challenges of correctly employing the GDAL python library.
 [test_create_dataset.py](https://github.com/openskope/timeseries-service/blob/master/python/skope/tests/raster_dataset/test_create_dataset.py) | Python tests | [Pytest](https://docs.pytest.org) tests of the `RasterDataset.create()` factory method used to create new raster dataset files.
-[timeseries.post.tests.js](https://github.com/openskope/timeseries-service/blob/master/javascript/__tests__/timeseries.post.tests.js) | Javascript tests | [Jest](https://jestjs.io/) tests of the POST timeseries service.  Written in Javascript, these tests can verify the behavior of the original Java implementation of the timeseries service, and the new Python (Flask) implementation of the service currently under development.  The tests also serve as examples for use in web applications that invoke either implementation of the service.
+[timeseries.post.tests.js](https://github.com/openskope/timeseries-service/blob/master/javascript/__tests__/timeseries.post.tests.js) | Javascript tests | [Jest](https://jestjs.io/) tests of the POST timeseries service.  Written in Javascript, these tests can verify the behavior of the original Java implementation of the timeseries service, as well as the new Python (Flask) implementation of the service currently under development.  The tests also serve as examples for use in web applications that invoke either implementation of the service.
 [Exercise_timeseries_service .ipynb](http://nbviewer.jupyter.org/github/openskope/skope-notebooks/blob/master/Exercise_timeseries_service.ipynb) | IPython | Jupyter notebook exercising the time-series service using Python. By default it employs the production time-series service at http://app.openskope.org.
 [download_lbda_dataset .ipynb](http://nbviewer.jupyter.org/github/openskope/skope-notebooks/blob/master/download_lbda_v2_dataset_from_noaa.ipynb) | IPython | Jupyter notebook that downloads the original Palmer Modified Drought Index (PMDI) variable of the Living Blended Drought Product (LBDP) dataset from the public data repository hosted by NOAA. Analyzes the downloaded data and metadata, revealing the distribution of dataset values.
 [*Timeseries-Service README*](https://github.com/openskope/timeseries-service/blob/master/README.md) | *Documentation* | Instructions for deploying the Java implementation of the timeseries service, and for querying the service from other applications.
 ***
 
 ### YesWorkflow - Workflow annotation and provenance support for scripts
+
 I am the primary developer of the **YesWorkflow** (YW) toolkit, which aims to provide a number of the benefits of using a scientific workflow management system without having to rewrite scripts and other scientific software.  Rather than reimplement code so that it can be executed and managed by a workflow engine, a YesWorkflow user simply adds special YesWorkflow (YW) comments to existing scripts. These comments declare how data is used and results produced, step by step, by the script. The YesWorkflow tools interpret the YW comments and produce graphical output that reveals the stages of computation and the flow of data in the script.
 
 Artifact | Type | Description
