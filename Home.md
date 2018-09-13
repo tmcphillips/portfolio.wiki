@@ -2,12 +2,12 @@
 
 This page highlights a number of projects I have had the pleasure of working on in recent years.
 It includes brief descriptions of the projects, samples of code and other artifacts I 
-contributed to the projects, and explanations of these samples in the context of the projects.
+contributed to the projects, and explanations of these artifacts in the context of the projects.
 
-Over half of the source files listed represent **automated tests**.  Tests are in many ways 
-the most important part of the projects.  They emphasize *what* the software is intended to do 
-over *how* it does it, and they serve as executable documentation of the production code that 
-remains current, unlike static documentation in code can quickly go out of date.
+Over half of the source files listed below represent **automated tests**.  Tests are critical components
+of each project.  Automated tests emphasize *what* the software is intended to do 
+over *how* it does it.  Tests serve as executable documentation of production code that is less
+likely to be out of sync with the latest revision of the code.
 
 ***
 
