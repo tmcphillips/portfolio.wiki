@@ -2,7 +2,7 @@ This page highlights a number of projects I have had the pleasure of contributin
 It includes brief descriptions of the projects, samples of code and other artifacts I 
 authored, and explanations of these artifacts in the context of the projects.
 
-Over half of the source files listed below represent **automated tests**.  Tests are critical components
+Over half of the source files included below represent **automated tests**. Tests are critical components
 of each project. They emphasize *what* the software is intended to do 
 over how it does it. Automated tests serve as executable documentation of production code that is less
 likely to be out of sync with the latest revision of the code.
