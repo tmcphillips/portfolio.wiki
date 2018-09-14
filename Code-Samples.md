@@ -1,5 +1,3 @@
-# Overview of code samples
-
 This page highlights a number of projects I have had the pleasure of contributing to in recent years.
 It includes brief descriptions of the projects, samples of code and other artifacts I 
 authored, and explanations of these artifacts in the context of the projects.
